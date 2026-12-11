@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build:*)",
+      "Bash(dotnet test:*)",
+      "Bash(dotnet format:*)",
+      "Bash(dotnet restore:*)"
+    ],
+    "deny": [
+      "Read(./**/appsettings.*.local.json)",
+      "Read(./.env)"
+    ]
+  }
+}
